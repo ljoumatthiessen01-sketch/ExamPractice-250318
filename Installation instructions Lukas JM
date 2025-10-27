@@ -1,0 +1,15 @@
+https://www.hp.com/us-en/shop/tech-takes/how-to-boot-from-usb-drive-on-windows-10-pcs#:~:text=Creating%20a%20Bootable%20USB%20Drive&text=Use%20the%20official%20Windows%20Media,Windows%2010%20on%20another%20PC
+
+
+https://support.microsoft.com/en-us/windows/create-installation-media-for-windows-99a58364-8c02-206f-aa6f-40c3b507420d
+
+**First**, you need to download the windows 10 ISO file from the windows 10 download site, a third party could work, but could have you risk downloading malware. 
+
+**Second**, you need a tool that can burn the ISO file to a USB, either mediacreationtool.exe, or rufus, balena etcher, whichever you prefer.
+
+Once you've put windows 10 onto the USB, you need to insert it into the pc you're installing windows onto, that pc needs to be able to boot from a USB, before booting from the hard drive. Which can be changed by going into the bios. 
+
+If you've done that all correctly, when you boot up your pc, there should be a setup interface to install windows onto the pc. This will include selecting which partition of your storage you want to install windows into, and making or signing into your Microsoft or google accounts, if you want.
+
+If you've completed the setup, windows will begin installing and eventually finish, leaving you with windows installed on your computer
+
